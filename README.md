@@ -19,9 +19,11 @@ Para que o DOS identifique e exiba seus jogos perfeitamente, siga este padrão e
 2. **Releases:**
    - Crie uma Release (ex: `v1.0`).
    - Anexe o arquivo `.apk` nos Assets.
-   - Adicione um arquivo `icon.png` (512x512 sugerido) nos Assets da release para o ícone do jogo.
-   - Anexe capturas de tela com nome começando por `screenshot` (ex: `screenshot1.png`).
-3. **Documentação:** O conteúdo do seu `README.md` será usado como a seção "Sobre este jogo" na loja. Use markdown à vontade!
+3. **Documentação e Mídia (Automático):**
+   - O DOS lerá o seu `README.md`.
+   - **Ícone:** A **primeira imagem** encontrada no seu README será usada como o ícone na loja.
+   - **Screenshots:** Todas as **outras imagens** do README aparecerão no carrossel de capturas de tela.
+   - **Fallback:** Se o README não tiver imagens, o app ainda procurará por `icon.png` e `screenshot.png` nos assets da release.
 4. **Metadados (Opcional):** Adicione no corpo da Release:
    - `minSdk: 21` (Para indicar a versão mínima do Android).
 
